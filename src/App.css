@@ -1,0 +1,68 @@
+/* Reset + base styling */
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #f5f5f5;
+}
+
+/* Heading at top */
+.title {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 40px;
+}
+
+/* Center the box in page */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login / Home box */
+.box {
+  width: 400px;
+  padding: 30px;
+  border: 1px solid #aaa;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* Sign In text */
+.box h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Label */
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+/* Input field */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Greeting text */
+.box p {
+  margin: 20px 0;
+  font-size: 18px;
+}
